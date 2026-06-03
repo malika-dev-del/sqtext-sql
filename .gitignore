@@ -1,0 +1,23 @@
+# secrets — never commit
+.env
+
+# generated at runtime
+data/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# virtual env
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
